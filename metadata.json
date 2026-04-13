@@ -1,0 +1,6 @@
+{
+  "name": "DanceBuddy Pro",
+  "description": "Professional dance schedule and social platform with monthly calendar, buddy messaging, and AI summaries.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}

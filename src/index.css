@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --color-sunny-yellow: #FFD600;
+  --color-sunny-orange: #FF8A00;
+  --color-cool-black: #121212;
+  --color-cool-gray: #1E1E1E;
+  --color-dance-blue: #00F0FF;
+}
+
+@layer base {
+  body {
+    @apply bg-cool-black text-white font-sans;
+  }
+}
+
+.sunny-card {
+  @apply bg-cool-gray border border-white/10 rounded-3xl shadow-xl;
+}
+
+.sunny-button {
+  @apply bg-sunny-yellow text-black font-bold rounded-2xl hover:bg-sunny-orange transition-all active:scale-95 flex items-center justify-center;
+}
+
+.sunny-input {
+  @apply bg-cool-gray border-2 border-white/5 rounded-2xl p-4 focus:border-sunny-yellow outline-none transition-all text-white placeholder:text-gray-500;
+}
+
+.glass-panel {
+  @apply bg-white/5 backdrop-blur-lg border border-white/10;
+}
+
+.dance-gradient {
+  @apply bg-gradient-to-br from-sunny-yellow to-sunny-orange;
+}
